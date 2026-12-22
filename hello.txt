@@ -1,2 +1,2 @@
-Welcome to GitHubello, Git!
+Welcome to GitHub
 I am learning DevOps
